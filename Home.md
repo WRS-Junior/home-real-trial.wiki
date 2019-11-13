@@ -1,1 +1,1 @@
-Welcome to the home-real-trial wiki!
+WRS Junior Real trial
